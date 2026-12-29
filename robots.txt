@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://p8game.club/sitemap.xml
+Host: p8game.club
