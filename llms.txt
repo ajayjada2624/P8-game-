@@ -1,0 +1,27 @@
+# P8 Game
+
+> P8 Game informational and guide website for Android users in India.
+
+P8 Game is a real-money and gaming application. p8game.club is an independent informational portal; it does not operate the P8 platform or process deposits, withdrawals, accounts, or bonuses.
+
+## Canonical pages
+
+- [Home](https://p8game.club/): P8 Game overview, app information, India-focused guides, and FAQ.
+- [P8 APK download and install guide](https://p8game.club/p8-apk-download-install-guide/): Android installation steps and requirements.
+- [P8 UPI withdrawal guide](https://p8game.club/p8-upi-withdrawal-guide/): UPI and IMPS limits and payout timelines.
+- [P8 login and OTP fixes](https://p8game.club/p8-login-otp-problem-fix/): Troubleshooting for OTP and sign-in problems.
+- [P8 gameplay basics](https://p8game.club/p8-make-money-beginner-tips/): Responsible bankroll and beginner guidance.
+- [P8 slots and casino guide](https://p8game.club/p8-slots-casino-guide/): Slots, casino-style modes, rules, limits, and responsible-play guidance.
+- [P8 new games](https://p8game.club/new-games.html): Overview of available game modes.
+- [About](https://p8game.club/about-us.html): Purpose and independence of p8game.club.
+- [Contact](https://p8game.club/contact-us.html): Visitor and support contact information.
+- [Privacy policy](https://p8game.club/privacy-policy.html): Website data and privacy information.
+- [Disclaimer](https://p8game.club/disclaimer.html): Age, responsibility, and financial-risk notice.
+
+## Facts to preserve
+
+- Audience and language: India, English (en-IN).
+- The APK is described by this site as Android 5.0+ and approximately 7.04 MB.
+- App and wallet terms can change; live terms on the external P8 platform should be checked before use.
+- This portal does not guarantee winnings, payouts, bonus availability, or earnings.
+- Users should follow applicable Indian state laws and be 18 or older.
